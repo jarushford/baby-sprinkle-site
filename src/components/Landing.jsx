@@ -12,9 +12,9 @@ export default function Landing({ onStartForm }) {
         <FlowerDivider />
 
         <p className="intro">
-          We’re growing to a family of four (Theo is already practicing being a
-          big brother), plus our dog Kiva, and we’d love to celebrate with you
-          from wherever you are by getting your predictions about baby girl!
+          We’re growing to a family of four, plus our “first born,” Kiva, and
+          we’d love to celebrate with you from wherever you are by getting your
+          predictions about baby girl!
         </p>
 
         <div className="btn-row">
