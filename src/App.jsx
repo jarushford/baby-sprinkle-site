@@ -29,15 +29,15 @@ function App() {
       if (form[key]) data.append(GOOGLE_FORM.entries[key], form[key])
     })
 
+    // Parse YYYY-MM-DD directly — avoid Date() UTC timezone shift
     if (form.birthDate) {
-      const d = new Date(form.birthDate)
-      if (!Number.isNaN(d.getTime())) {
+      const parts = form.birthDate.split('-')
+      if (parts.length === 3) {
+        const [year, month, day] = parts
         const id = GOOGLE_FORM.entries.birthDate
-        data.append(`${id}_year`, String(d.getFullYear()))
-        data.append(`${id}_month`, String(d.getMonth() + 1))
-        data.append(`${id}_day`, String(d.getDate()))
-      } else {
-        data.append(GOOGLE_FORM.entries.birthDate, form.birthDate)
+        data.append(`${id}_year`, year)
+        data.append(`${id}_month`, String(Number(month)))
+        data.append(`${id}_day`, String(Number(day)))
       }
     }
 
