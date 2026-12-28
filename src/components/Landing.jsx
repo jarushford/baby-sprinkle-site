@@ -14,8 +14,7 @@ export default function Landing({ onStartForm }) {
         <p className="intro">
           We’re growing to a family of four (Theo is already practicing being a
           big brother), plus our dog Kiva, and we’d love to celebrate with you
-          from wherever you are. There’s no video call and no set time. Drop by
-          and join in whenever it suits you.
+          from wherever you are by getting your predictions about baby girl!
         </p>
 
         <div className="btn-row">
