@@ -48,8 +48,7 @@ export default function Landing({ onStartForm }) {
       <h2 className="section-title">The prediction game</h2>
       <p className="section-desc">
         Make your predictions. Answer as many or as few as you like. The parents
-        can see everyone’s answers. We’ll transfer your predictions onto
-        keepsake cards and save them for her.
+        can see everyone’s answers.
       </p>
 
       <div className="btn-row" style={{ marginTop: '0.5rem' }}>
