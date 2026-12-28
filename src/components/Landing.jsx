@@ -7,7 +7,6 @@ export default function Landing({ onStartForm }) {
       <header className="header">
         <h1>Baby Girl Rushford</h1>
         <p className="due-date">Due April 27th, 2027</p>
-        <p className="deadline">Guesses are open through March 31st, 2027.</p>
 
         <FlowerDivider />
 
